@@ -5,6 +5,7 @@ menus = [
         {"page_id": "page_img_suofang", "tool_name": "批量图片缩放"},
         {"page_id": "page_img_ocr", "tool_name": "批量图片OCR"},
         {"page_id": "page_img_fmt", "tool_name": "批量修改格式"},
+        {"page_id": "page_img_shuiyin", "tool_name": "批量文字水印"},
         {"page_id": "page_img_table", "tool_name": "图片转表格"},
     ]},
     {"menu_name": "PDF处理", "child": [
